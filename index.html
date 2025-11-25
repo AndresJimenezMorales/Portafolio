@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Andres Felipe Jimenez - Portafolio Personal</title>
+        <meta name="description" content="Portafolio profesional de desarrollo web">
+        <link rel="stylesheet" href="styles.css">
+        <!-- Font Awesome -->
+        
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container">
+            <div class="header-content">
+                <a href="#" class="logo">Andres Felipe Jimenez</a>
+                <nav class="nav" id="nav">
+                    <ul class="nav-list">
+                        <li><a href="#inicio" class="nav-link">Inicio</a></li>
+                        <li><a href="#sobre-mi" class="nav-link">Sobre Mí</a></li>
+                        <li><a href="#habilidades" class="nav-link">Habilidades</a></li>
+                        <li><a href="#proyectos" class="nav-link">Proyectos</a></li>
+                        <li><a href="#experiencia" class="nav-link">Experiencia</a></li>
+                        <li><a href="#contacto" class="nav-link">Contacto</a></li>
+                    </ul>
+                </nav>
+                <button class="menu-toggle" id="menuToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="inicio">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title fade-in">
+                        Hola, soy<br>
+                        <span class="highlight">Andres Felipe Jimenez</span>
+                    </h1>
+                    <p class="hero-subtitle fade-in">Desarrollador Full Stack & Diseñador Creativo</p>
+                    <p class="hero-description fade-in">
+                        Creo experiencias digitales excepcionales que combinan diseño elegante con código limpio y funcional.
+                    </p>
+                    <a href="#contacto" class="btn btn-primary fade-in">Contáctame</a>
+                </div>
+                <div class="hero-image fade-in">
+                    <div class="avatar">
+                        <img src="WhatsApp Image 2025-11-25 at 12.13.39 PM.jpeg" alt="Tu Nombre">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sobre Mí -->
+    <section class="section about" id="sobre-mi">
+        <div class="container">
+            <h2 class="section-title scroll-reveal">Sobre Mí</h2>
+            <div class="about-content">
+                <div class="about-text scroll-reveal">
+                    <p class="lead">
+                        Soy un desarrollador apasionado por crear soluciones digitales que marcan la diferencia.
+                    </p>
+                    <p>
+                        Con más de 5 años de experiencia en desarrollo web, me especializo en construir aplicaciones modernas y responsivas utilizando las últimas tecnologías. Mi enfoque combina habilidades técnicas sólidas con una sensibilidad por el diseño, lo que me permite crear productos que no solo funcionan perfectamente, sino que también ofrecen experiencias de usuario excepcionales.
+                    </p>
+                    <p>
+                        Cuando no estoy programando, disfruto aprender nuevas tecnologías, contribuir a proyectos de código abierto y compartir conocimientos con la comunidad de desarrolladores. Me motiva especialmente trabajar en proyectos que tengan un impacto positivo en las personas.
+                    </p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <span class="stat-number">50+</span>
+                            <span class="stat-label">Proyectos Completados</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">30+</span>
+                            <span class="stat-label">Clientes Satisfechos</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">5+</span>
+                            <span class="stat-label">Años de Experiencia</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Habilidades -->
+    <section class="section skills" id="habilidades">
+        <div class="container">
+            <h2 class="section-title scroll-reveal">Habilidades</h2>
+            <div class="skills-grid">
+                <div class="skill-card scroll-reveal">
+                    <div class="skill-icon">
+                        <i class="fab fa-html5"></i>
+                    </div>
+                    <h3 class="skill-name">HTML5 & CSS3</h3>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-progress="95"></div>
+                    </div>
+                    <span class="skill-percentage">95%</span>
+                </div>
+
+                <div class="skill-card scroll-reveal">
+                    <div class="skill-icon">
+                        <i class="fab fa-js"></i>
+                    </div>
+                    <h3 class="skill-name">JavaScript</h3>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-progress="90"></div>
+                    </div>
+                    <span class="skill-percentage">90%</span>
+                </div>
+
+                <div class="skill-card scroll-reveal">
+                    <div class="skill-icon">
+                        <i class="fab fa-python"></i>
+                    </div>
+                    <h3 class="skill-name">Python</h3>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-progress="65"></div>
+                    </div>
+                    <span class="skill-percentage">65%</span>
+                </div>
+
+                <div class="skill-card scroll-reveal">
+                    <div class="skill-icon">
+                        <i class="fab fa-laravel"></i>
+                    </div>
+                    <h3 class="skill-name">Laravel</h3>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-progress="75"></div>
+                    </div>
+                    <span class="skill-percentage">75%</span>
+                </div>
+
+                <div class="skill-card scroll-reveal">
+                    <div class="skill-icon">
+                        <i class="fas fa-database"></i>
+                    </div>
+                    <h3 class="skill-name">Bases de Datos</h3>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-progress="82"></div>
+                    </div>
+                    <span class="skill-percentage">82%</span>
+                </div>
+
+                <div class="skill-card scroll-reveal">
+                    <div class="skill-icon">
+                        <i class="fas fa-php"></i>
+                    </div>
+                    <h3 class="skill-name">PHP</h3>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-progress="80"></div>
+                    </div>
+                    <span class="skill-percentage">80%</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Proyectos -->
+    <section class="section projects" id="proyectos">
+        <div class="container">
+            <h2 class="section-title scroll-reveal">Proyectos Destacados</h2>
+            <div class="projects-grid">
+                <div class="project-card scroll-reveal">
+                    <div class="project-image">
+                        <img src="/placeholder.svg?height=300&width=500" alt="E-Commerce Platform">
+                        <div class="project-overlay">
+                            <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">Plataforma E-Commerce</h3>
+                        <p class="project-description">
+                            Una tienda online completa con carrito de compras, sistema de pagos integrado y panel de administración.
+                        </p>
+                        <div class="project-tags">
+                            <span class="tag">React</span>
+                            <span class="tag">Node.js</span>
+                            <span class="tag">MongoDB</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card scroll-reveal">
+                    <div class="project-image">
+                        <img src="/placeholder.svg?height=300&width=500" alt="Fitness App">
+                        <div class="project-overlay">
+                            <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">App de Fitness</h3>
+                        <p class="project-description">
+                            Aplicación móvil para seguimiento de entrenamientos con estadísticas en tiempo real y planes personalizados.
+                        </p>
+                        <div class="project-tags">
+                            <span class="tag">React Native</span>
+                            <span class="tag">Firebase</span>
+                            <span class="tag">Redux</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card scroll-reveal">
+                    <div class="project-image">
+                        <img src="/placeholder.svg?height=300&width=500" alt="Portfolio Website">
+                        <div class="project-overlay">
+                            <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">Portfolio Interactivo</h3>
+                        <p class="project-description">
+                            Sitio web portfolio con animaciones 3D, transiciones suaves y diseño completamente responsive.
+                        </p>
+                        <div class="project-tags">
+                            <span class="tag">Next.js</span>
+                            <span class="tag">Three.js</span>
+                            <span class="tag">Tailwind</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card scroll-reveal">
+                    <div class="project-image">
+                        <img src="/placeholder.svg?height=300&width=500" alt="Task Manager">
+                        <div class="project-overlay">
+                            <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">Sistema de Gestión</h3>
+                        <p class="project-description">
+                            Plataforma de gestión de proyectos con colaboración en tiempo real y tableros Kanban.
+                        </p>
+                        <div class="project-tags">
+                            <span class="tag">Vue.js</span>
+                            <span class="tag">Socket.io</span>
+                            <span class="tag">PostgreSQL</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card scroll-reveal">
+                    <div class="project-image">
+                        <img src="/placeholder.svg?height=300&width=500" alt="AI Chatbot">
+                        <div class="project-overlay">
+                            <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">Chatbot con IA</h3>
+                        <p class="project-description">
+                            Asistente virtual inteligente con procesamiento de lenguaje natural y aprendizaje automático.
+                        </p>
+                        <div class="project-tags">
+                            <span class="tag">Python</span>
+                            <span class="tag">TensorFlow</span>
+                            <span class="tag">Flask</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card scroll-reveal">
+                    <div class="project-image">
+                        <img src="/placeholder.svg?height=300&width=500" alt="Weather App">
+                        <div class="project-overlay">
+                            <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">App del Clima</h3>
+                        <p class="project-description">
+                            Aplicación meteorológica con pronósticos precisos, mapas interactivos y alertas personalizadas.
+                        </p>
+                        <div class="project-tags">
+                            <span class="tag">Angular</span>
+                            <span class="tag">API REST</span>
+                            <span class="tag">PWA</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experiencia -->
+    <section class="section experience" id="experiencia">
+        <div class="container">
+            <h2 class="section-title scroll-reveal">Experiencia & Educación</h2>
+            <div class="timeline">
+                <div class="timeline-item scroll-reveal">
+                    <div class="timeline-icon">
+                        <i class="fas fa-briefcase"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">2024 - Presente</span>
+                        <h3 class="timeline-title">Analisis y Desarrollo de Software</h3>
+                        <h4 class="timeline-company">SENA</h4>
+                        <p class="timeline-description">
+                            Diseño y desarrollo de soluciones de software institucionales: análisis de requisitos, arquitectura y despliegue de aplicaciones escalables. Coordinación de equipos, integración continua y optimización de rendimiento y mantenibilidad.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="timeline-item scroll-reveal">
+                    <div class="timeline-icon">
+                        <i class="fas fa-briefcase"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">2023</span>
+                        <h3 class="timeline-title">Bachiller</h3>
+                        <h4 class="timeline-company">Institucion Educativa Augusto Zuluaga Patiño</h4>
+                        <p class="timeline-description">
+                            Bachiller académico con énfasis en el medio ambiente y la salud. Participación activa en proyectos ecológicos y actividades comunitarias.
+                        </p>
+                    </div>
+                </div>             
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto -->
+    <section class="section contact" id="contacto">
+        <div class="container">
+            <h2 class="section-title scroll-reveal">Contáctame</h2>
+            <div class="contact-content">
+                <div class="contact-info scroll-reveal">
+                    <h3 class="contact-subtitle">Hablemos de tu proyecto</h3>
+                    <p class="contact-description">
+                        Estoy siempre interesado en nuevos desafíos y oportunidades. Si tienes un proyecto en mente o simplemente quieres conectar, no dudes en contactarme.
+                    </p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>andresjimenez171106@gmail.com.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <span>+57 320 695 4471</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Pereira, Colombia</span>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="http://github.com/AndresJimenezMorales" class="social-link" aria-label="GitHub">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="https://www.instagram.com/andres_1711x?igsh=MTFpMDljb2Q1YXFzYg==" class="social-link" aria-label="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://wa.me/573206954471" class="social-link" aria-label="WhatsApp" target="_blank" rel="noopener noreferrer">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                    </div>
+                </div>
+                <form class="contact-form scroll-reveal" id="form">
+                    <div class="form-group">
+                        <label for="nombre">Nombre</label>
+                        <input type="text" id="nombre" name="nombre" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="correo">Email</label>
+                        <input type="email" id="correo" name="correo" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="asunto">Asunto</label>
+                        <input type="text" id="subject" name="asunto" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="mensaje">Mensaje</label>
+                        <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary">Enviar Mensaje</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p class="footer-text">© 2025 Andres Felipe Jimenez. Diseñado con <i class="fas fa-heart"></i> y código.</p>
+                <p class="footer-text">Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+    <script src="config.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
